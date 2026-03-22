@@ -1,0 +1,8 @@
+{
+  "name": "bedrock-chatbot",
+  "title": "Bedrock Chatbot",
+  "description": "Conversational AI chatbot powered by Amazon Bedrock (Claude 3.5 Sonnet). Lambda handler with multi-turn conversation history in DynamoDB (TTL-based). REST API with session management.",
+  "tags": ["ai","bedrock","lambda","dynamodb","chatbot","llm"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

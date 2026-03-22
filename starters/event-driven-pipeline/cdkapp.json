@@ -1,0 +1,8 @@
+{
+  "name": "event-driven-pipeline",
+  "title": "Event-Driven Pipeline",
+  "description": "SNS fan-out to three SQS queues (notify, analytics, audit) each with a Lambda consumer and dead-letter queue. Includes a custom EventBridge bus for cross-service domain events and DLQ alarms.",
+  "tags": ["serverless","eventbridge","sqs","sns","lambda","messaging"],
+  "author": "kellybrown",
+  "difficulty": "beginner"
+}

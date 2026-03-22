@@ -1,0 +1,8 @@
+{
+  "name": "websocket-api",
+  "title": "WebSocket API",
+  "description": "API Gateway WebSocket API with Lambda handlers for $connect, $disconnect, and custom message routes. DynamoDB connections table with userId GSI for server-push messaging.",
+  "tags": ["serverless","websocket","apigateway","lambda","dynamodb","realtime"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "step-functions-workflow",
+  "title": "Step Functions Workflow",
+  "description": "Express Step Functions workflow with validate → process → notify steps, error handling with Catch/Retry, Choice branching, and an API Gateway trigger endpoint. CloudWatch failure alarm included.",
+  "tags": ["serverless","stepfunctions","lambda","workflow","orchestration"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

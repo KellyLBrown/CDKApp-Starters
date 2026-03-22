@@ -1,0 +1,8 @@
+{
+  "name": "serverless-api",
+  "title": "Serverless REST API",
+  "description": "API Gateway + Lambda + DynamoDB with TypeScript. Full CRUD boilerplate with IAM roles, environment config, and local testing setup.",
+  "tags": ["serverless", "api", "lambda", "dynamodb"],
+  "author": "kellybrown",
+  "difficulty": "beginner"
+}

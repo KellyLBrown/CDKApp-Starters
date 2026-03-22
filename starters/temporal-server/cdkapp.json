@@ -1,0 +1,8 @@
+{
+  "name": "temporal-server",
+  "title": "Fargate Based Temporal Server",
+  "description": "Temporal workflow server on ECS Fargate — no Kubernetes or Helm required. Aurora PostgreSQL 15 Serverless v2, NLB on port 7233, Route53 DNS, and optional Web UI sidecar. Simpler and typically cheaper than the standard EKS/Helm approach.",
+  "tags": ["temporal","ecs","fargate","aurora","nlb","workflows"],
+  "author": "kellybrown",
+  "difficulty": "advanced"
+}

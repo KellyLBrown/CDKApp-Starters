@@ -1,0 +1,8 @@
+{
+  "name": "full-stack-webapp",
+  "title": "Full-Stack Web App",
+  "description": "CloudFront + S3 frontend, API Gateway + Lambda backend, Cognito auth, and Aurora Serverless v2 PostgreSQL database. Production-ready full-stack pattern with all wiring included.",
+  "tags": ["full-stack","cloudfront","cognito","aurora","apigateway","lambda"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "cognito-auth",
+  "title": "Cognito Auth + API Gateway",
+  "description": "Cognito User Pool with hosted UI, SPA and server-side app clients, and an API Gateway REST API protected by a Cognito JWT authorizer. Includes public and protected Lambda endpoints.",
+  "tags": ["cognito","auth","apigateway","lambda","security"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

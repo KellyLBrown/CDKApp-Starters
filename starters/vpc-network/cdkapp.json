@@ -1,0 +1,8 @@
+{
+  "name": "vpc-network",
+  "title": "VPC Network Foundation",
+  "description": "Production-ready VPC with 3 AZs, public/private/isolated subnets, NAT gateways, S3/DynamoDB gateway endpoints, ECR/SSM/CloudWatch interface endpoints, VPC Flow Logs to S3, and an SSM-only bastion host.",
+  "tags": ["networking","vpc","security","bastion"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

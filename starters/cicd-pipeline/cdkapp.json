@@ -1,0 +1,8 @@
+{
+  "name": "cicd-pipeline",
+  "title": "CI/CD Pipeline (CDK Pipelines)",
+  "description": "Self-mutating CDK Pipeline connected to a GitHub repository via CodeStar Connection. Deploys through Staging and Production stages with manual approval and a smoke test step.",
+  "tags": ["cicd","codepipeline","codebuild","github","devops"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

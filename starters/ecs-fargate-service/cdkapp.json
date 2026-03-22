@@ -1,0 +1,8 @@
+{
+  "name": "ecs-fargate-service",
+  "title": "ECS Fargate Service",
+  "description": "Containerised service on ECS Fargate behind an Application Load Balancer. Includes ECR repository, ARM64 tasks, CPU + request-count auto-scaling, health checks, and CloudWatch alarms.",
+  "tags": ["containers","ecs","fargate","alb","ecr","autoscaling"],
+  "author": "kellybrown",
+  "difficulty": "intermediate"
+}

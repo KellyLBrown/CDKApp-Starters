@@ -1,0 +1,8 @@
+{
+  "name": "scheduled-lambda",
+  "title": "Scheduled Lambda Job",
+  "description": "EventBridge scheduled rule triggering a Lambda function on a cron or rate schedule. Includes DynamoDB state table, CloudWatch error/duration alarms, and SNS alarm notifications.",
+  "tags": ["serverless","lambda","eventbridge","cron","cloudwatch"],
+  "author": "kellybrown",
+  "difficulty": "beginner"
+}

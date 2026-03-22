@@ -1,0 +1,117 @@
+{
+  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "starters": [
+    {
+      "name": "serverless-api",
+      "title": "Serverless REST API",
+      "description": "API Gateway + Lambda + DynamoDB with TypeScript. Full CRUD boilerplate with IAM roles, environment config, and local testing setup.",
+      "tags": ["serverless", "api", "lambda", "dynamodb"],
+      "author": "kellybrown",
+      "difficulty": "beginner"
+    },
+    {
+      "name": "static-site",
+      "title": "Static Site (CloudFront + S3)",
+      "description": "CloudFront distribution with S3 origin and Origin Access Control, HTTPS redirect, security headers, SPA error routing, and optional custom domain with ACM + Route53.",
+      "tags": ["cloudfront", "s3", "static", "frontend", "route53"],
+      "author": "kellybrown",
+      "difficulty": "beginner"
+    },
+    {
+      "name": "scheduled-lambda",
+      "title": "Scheduled Lambda Job",
+      "description": "EventBridge scheduled rule triggering a Lambda function on a cron or rate schedule. Includes DynamoDB state table, CloudWatch error/duration alarms, and SNS alarm notifications.",
+      "tags": ["serverless", "lambda", "eventbridge", "cron", "cloudwatch"],
+      "author": "kellybrown",
+      "difficulty": "beginner"
+    },
+    {
+      "name": "event-driven-pipeline",
+      "title": "Event-Driven Pipeline",
+      "description": "SNS fan-out to three SQS queues (notify, analytics, audit) each with a Lambda consumer and dead-letter queue. Includes a custom EventBridge bus for cross-service domain events and DLQ alarms.",
+      "tags": ["serverless", "eventbridge", "sqs", "sns", "lambda", "messaging"],
+      "author": "kellybrown",
+      "difficulty": "beginner"
+    },
+    {
+      "name": "vpc-network",
+      "title": "VPC Network Foundation",
+      "description": "Production-ready VPC with 3 AZs, public/private/isolated subnets, NAT gateways, S3/DynamoDB gateway endpoints, ECR/SSM/CloudWatch interface endpoints, VPC Flow Logs to S3, and an SSM-only bastion host.",
+      "tags": ["networking", "vpc", "security", "bastion"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "cognito-auth",
+      "title": "Cognito Auth + API Gateway",
+      "description": "Cognito User Pool with hosted UI, SPA and server-side app clients, and an API Gateway REST API protected by a Cognito JWT authorizer. Includes public and protected Lambda endpoints.",
+      "tags": ["cognito", "auth", "apigateway", "lambda", "security"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "full-stack-webapp",
+      "title": "Full-Stack Web App",
+      "description": "CloudFront + S3 frontend, API Gateway + Lambda backend, Cognito auth, and Aurora Serverless v2 PostgreSQL. Production-ready full-stack pattern with all wiring included.",
+      "tags": ["full-stack", "cloudfront", "cognito", "aurora", "apigateway", "lambda"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "ecs-fargate-service",
+      "title": "ECS Fargate Service",
+      "description": "Containerised service on ECS Fargate behind an Application Load Balancer. Includes ECR repository, ARM64 tasks, CPU + request-count auto-scaling, health checks, and CloudWatch alarms.",
+      "tags": ["containers", "ecs", "fargate", "alb", "ecr", "autoscaling"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "cicd-pipeline",
+      "title": "CI/CD Pipeline (CDK Pipelines)",
+      "description": "Self-mutating CDK Pipeline connected to a GitHub repository via CodeStar Connection. Deploys through Staging and Production stages with manual approval and a smoke test step.",
+      "tags": ["cicd", "codepipeline", "codebuild", "github", "devops"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "websocket-api",
+      "title": "WebSocket API",
+      "description": "API Gateway WebSocket API with Lambda handlers for $connect, $disconnect, and custom message routes. DynamoDB connections table with userId GSI for server-push messaging.",
+      "tags": ["serverless", "websocket", "apigateway", "lambda", "dynamodb", "realtime"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "step-functions-workflow",
+      "title": "Step Functions Workflow",
+      "description": "Express Step Functions workflow with validate → process → notify steps, error handling with Catch/Retry, Choice branching, and an API Gateway trigger endpoint. CloudWatch failure alarm included.",
+      "tags": ["serverless", "stepfunctions", "lambda", "workflow", "orchestration"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "bedrock-chatbot",
+      "title": "Bedrock Chatbot",
+      "description": "Conversational AI chatbot powered by Amazon Bedrock (Claude 3.5 Sonnet). Lambda handler with multi-turn conversation history in DynamoDB (TTL-based). REST API with session management.",
+      "tags": ["ai", "bedrock", "lambda", "dynamodb", "chatbot", "llm"],
+      "author": "kellybrown",
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "data-lake",
+      "title": "Data Lake Starter",
+      "description": "S3-based data lake with raw/processed/curated zones, Glue catalog and daily crawler, Athena WorkGroup, and a Kinesis Data Stream + Firehose ingestion pipeline. ETL Lambda for raw-to-processed transformation.",
+      "tags": ["data", "s3", "glue", "athena", "kinesis", "analytics"],
+      "author": "kellybrown",
+      "difficulty": "advanced"
+    },
+    {
+      "name": "temporal-server",
+      "title": "Fargate Based Temporal Server",
+      "description": "Temporal workflow server on ECS Fargate — no Kubernetes or Helm required. Aurora PostgreSQL 15 Serverless v2, NLB on port 7233, Route53 DNS, and optional Web UI sidecar. Simpler and typically cheaper than the standard EKS/Helm approach.",
+      "tags": ["temporal", "ecs", "fargate", "aurora", "nlb", "workflows"],
+      "author": "kellybrown",
+      "difficulty": "advanced"
+    }
+  ]
+}

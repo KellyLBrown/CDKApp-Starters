@@ -1,0 +1,153 @@
+{
+  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "layers": [
+    {
+      "id": "networking",
+      "title": "Networking",
+      "description": "VPC, load balancers, API gateways, and DNS",
+      "components": [
+        {
+          "name": "vpc",
+          "title": "VPC",
+          "description": "Public + private subnets, NAT gateway, and VPC endpoints. Required by ECS Fargate and RDS Aurora.",
+          "layer": "networking",
+          "requires": [],
+          "pairs_well_with": ["lambda", "ecs-fargate", "rds-aurora", "alb", "nlb"]
+        },
+        {
+          "name": "api-gateway",
+          "title": "API Gateway",
+          "description": "REST API with access logging, X-Ray tracing, CORS, and stage-level settings.",
+          "layer": "networking",
+          "requires": [],
+          "pairs_well_with": ["lambda", "route53"]
+        },
+        {
+          "name": "alb",
+          "title": "Application Load Balancer",
+          "description": "HTTP/HTTPS load balancer with listener rules. Works natively with ECS Fargate via the ApplicationLoadBalancedFargateService pattern.",
+          "layer": "networking",
+          "requires": ["vpc"],
+          "pairs_well_with": ["ecs-fargate", "route53"]
+        },
+        {
+          "name": "nlb",
+          "title": "Network Load Balancer",
+          "description": "TCP/UDP load balancer for high-performance, low-latency workloads. Supports static IPs and PrivateLink.",
+          "layer": "networking",
+          "requires": ["vpc"],
+          "pairs_well_with": ["ecs-fargate", "route53"]
+        },
+        {
+          "name": "route53",
+          "title": "Route 53",
+          "description": "Hosted zone with A/AAAA alias records pointing to ALB, NLB, or API Gateway.",
+          "layer": "networking",
+          "requires": [],
+          "pairs_well_with": ["alb", "nlb", "api-gateway"]
+        }
+      ]
+    },
+    {
+      "id": "compute",
+      "title": "Compute",
+      "description": "Lambda functions and containerised services",
+      "components": [
+        {
+          "name": "lambda",
+          "title": "Lambda Function",
+          "description": "Node.js 22 function with esbuild bundling, X-Ray active tracing, and CloudWatch log retention.",
+          "layer": "compute",
+          "requires": [],
+          "pairs_well_with": ["api-gateway", "dynamodb", "s3-bucket", "sqs-queue", "sns-topic", "secrets-manager", "eventbridge", "vpc"]
+        },
+        {
+          "name": "ecs-fargate",
+          "title": "ECS Fargate Service",
+          "description": "Serverless containers with ECR image, CloudWatch logs, and CPU auto-scaling. Requires a VPC (auto-added if missing).",
+          "layer": "compute",
+          "requires": ["vpc"],
+          "pairs_well_with": ["alb", "nlb", "dynamodb", "s3-bucket", "secrets-manager", "cloudwatch-alarms"]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data",
+      "description": "Databases, object storage, and caches",
+      "components": [
+        {
+          "name": "dynamodb",
+          "title": "DynamoDB Table",
+          "description": "On-demand table with AWS-managed encryption and point-in-time recovery enabled.",
+          "layer": "data",
+          "requires": [],
+          "pairs_well_with": ["lambda", "ecs-fargate", "cloudwatch-alarms"]
+        },
+        {
+          "name": "s3-bucket",
+          "title": "S3 Bucket",
+          "description": "Versioned bucket with S3-managed encryption, block public access, and enforced SSL.",
+          "layer": "data",
+          "requires": [],
+          "pairs_well_with": ["lambda", "ecs-fargate"]
+        },
+        {
+          "name": "rds-aurora",
+          "title": "RDS Aurora Serverless v2",
+          "description": "PostgreSQL 16-compatible Aurora cluster with auto-scaling capacity and Secrets Manager credentials rotation. Requires a VPC.",
+          "layer": "data",
+          "requires": ["vpc"],
+          "pairs_well_with": ["ecs-fargate", "lambda", "secrets-manager"]
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "title": "Utility",
+      "description": "Messaging, monitoring, and configuration",
+      "components": [
+        {
+          "name": "sqs-queue",
+          "title": "SQS Queue",
+          "description": "Standard queue with a dead-letter queue (3 retries) and SQS-managed encryption.",
+          "layer": "utility",
+          "requires": [],
+          "pairs_well_with": ["lambda", "sns-topic", "eventbridge", "cloudwatch-alarms"]
+        },
+        {
+          "name": "sns-topic",
+          "title": "SNS Topic",
+          "description": "Pub/sub topic with optional SQS and Lambda subscriptions wired automatically.",
+          "layer": "utility",
+          "requires": [],
+          "pairs_well_with": ["lambda", "sqs-queue"]
+        },
+        {
+          "name": "eventbridge",
+          "title": "EventBridge Rule",
+          "description": "Scheduled or pattern-matched event rule. Targets Lambda or SQS based on what else is selected.",
+          "layer": "utility",
+          "requires": [],
+          "pairs_well_with": ["lambda", "sqs-queue"]
+        },
+        {
+          "name": "cloudwatch-alarms",
+          "title": "CloudWatch Alarms",
+          "description": "Error and depth alarms for Lambda (errors), SQS (visible messages), and ECS (CPU utilisation).",
+          "layer": "utility",
+          "requires": [],
+          "pairs_well_with": ["lambda", "sqs-queue", "ecs-fargate"]
+        },
+        {
+          "name": "secrets-manager",
+          "title": "Secrets Manager",
+          "description": "Encrypted secret with auto-generated credentials. Automatically granted to Lambda and ECS task roles.",
+          "layer": "utility",
+          "requires": [],
+          "pairs_well_with": ["lambda", "ecs-fargate", "rds-aurora"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "data-lake",
+  "title": "Data Lake Starter",
+  "description": "S3-based data lake with raw/processed/curated zones, Glue catalog and daily crawler, Athena WorkGroup, and a Kinesis Data Stream + Firehose ingestion pipeline. ETL Lambda for raw-to-processed transformation.",
+  "tags": ["data","s3","glue","athena","kinesis","analytics"],
+  "author": "kellybrown",
+  "difficulty": "advanced"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "static-site",
+  "title": "Static Site (CloudFront + S3)",
+  "description": "CloudFront distribution with S3 origin and Origin Access Control, HTTPS redirect, security headers, SPA error routing, and optional custom domain with ACM + Route53.",
+  "tags": ["cloudfront","s3","static","frontend","route53"],
+  "author": "kellybrown",
+  "difficulty": "beginner"
+}
